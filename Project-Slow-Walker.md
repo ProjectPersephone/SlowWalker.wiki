@@ -4,10 +4,11 @@ Project Slow Walker is intended to be the first, slow step in a series of orbita
 
 Some of the required software:
 
-* Sprite temperature profile simulation
+* **Sprite temperature profile simulation**.
     Most of the time, the temperatures will be so high or so low that the tardigrades will be dormant. In a 90-minute orbit might be only a few minutes on either side when temperatures are neither freezing or boiling. Only then can we expect real ecosystem activity.
 
-* database of candidate food-chain species
-* instrumentation and control for the Sprite itself
+* **Database of candidate food-chain species**. For a true food chain, the Tardigrades would have to eat other living things. These creatures would also need to be extremophiles. Identifying and characterizing these species is an important task. Modeling the ecosystem will require detailed characterization.
+
+* **Instrumentation and control for the Sprite itself**. Ecosystem activity will require measurement, and communications to the ground about what was measured; it might also require control -- the ecosystem won't necessarily stay in balance just with the species available.
 
 For a more detailed overview of goals, see "[Project Slow Walker: an Ecosystem on a Femtosatellite](https://docs.google.com/document/d/1oEmokP3Ind5XAF3LFlgRgDRDkNJP5E5cew6gQKxcdAw/edit)".
