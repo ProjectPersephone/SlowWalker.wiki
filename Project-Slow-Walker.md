@@ -7,3 +7,5 @@ Some of the required software:
 * Sprite temperature profile simulation
 * database of candidate food-chain species
 * instrumentation and control for the Sprite itself
+
+For a more detailed overview of goals, see "[Project Slow Walker: an Ecosystem on a Femtosatellite](https://docs.google.com/document/d/1oEmokP3Ind5XAF3LFlgRgDRDkNJP5E5cew6gQKxcdAw/edit)".
