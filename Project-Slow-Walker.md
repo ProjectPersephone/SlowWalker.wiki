@@ -12,3 +12,8 @@ Some of the required software:
 * **Instrumentation and control for the Sprite itself**. Ecosystem activity will require measurement, and communications to the ground about what was measured; it might also require control -- the ecosystem won't necessarily stay in balance just with the species available.
 
 For a more detailed overview of goals, see "[Project Slow Walker: an Ecosystem on a Femtosatellite](https://docs.google.com/document/d/1oEmokP3Ind5XAF3LFlgRgDRDkNJP5E5cew6gQKxcdAw/edit)".
+
+Further Reading
+
+
+https://www.smithsonianmag.com/smart-news/how-kill-tardigrade-180964069/
